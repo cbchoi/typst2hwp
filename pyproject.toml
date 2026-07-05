@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typst2hwp"
+version = "0.1.0"
+description = "Convert a subset of Typst markup to Hancom HWPX (.hwpx) documents"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "typst2hwp contributors" }]
+keywords = ["typst", "hwp", "hwpx", "hancom", "hangul", "owpml"]
+
+[project.scripts]
+typst2hwp = "typst2hwp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["typst2hwp*"]
